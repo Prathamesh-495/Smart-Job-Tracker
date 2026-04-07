@@ -36,3 +36,5 @@ build/
 target/
 *.class
 application.properties
+node_modules/
+package-lock.json
